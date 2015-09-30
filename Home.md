@@ -1,0 +1,1 @@
+The aim of this repository is to create a tool (or script) which would automatically change parameters of NFS server according to performance needs (or to get maximum performance combined by several parameters).
