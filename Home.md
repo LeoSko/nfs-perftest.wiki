@@ -1,1 +1,13 @@
-The aim of this repository is to create a tool (or script) which would automatically change parameters of NFS server according to performance needs (or to get maximum performance combined by several parameters).
+== Цель
+
+Разработать методику [адаптивной] настройки параметров протокола NFS для конкретной нагрузки с целью обеспечения максимальной производительности (время отклика/задержка)
+
+== Задачи
+
+  * определить список параметров для настройки NFS (все ли они управляемы в runtime?)
+  * определить паттерны доступа
+  * автоматизировать запуск тестов для выбранных патернов, и сбор характеристик. 
+
+== Допущения
+
+  * связь хорошая
